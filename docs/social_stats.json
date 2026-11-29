@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T08:01:14.900779Z",
+  "updatedAt": "2026-11-29T17:13:50.418214Z",
   "youtube": {
     "count": 849000,
     "display": "849,000",
     "source": "Social Blade",
     "sourceUrl": "https://socialblade.com/youtube/handle/gon_vl/realtime",
-    "lastSuccessAt": "2026-11-29T08:01:14.900795Z",
+    "lastSuccessAt": "2026-11-29T17:13:50.418228Z",
     "status": "ok"
   },
   "x": {
@@ -23,7 +23,7 @@
     "display": "552,872",
     "source": "Streams Charts",
     "sourceUrl": "https://streamscharts.com/channels/gon_vl",
-    "lastSuccessAt": "2026-11-29T08:01:17.204290Z",
+    "lastSuccessAt": "2026-11-29T17:13:51.596328Z",
     "status": "ok"
   }
 }
