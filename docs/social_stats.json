@@ -1,29 +1,28 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T05:04:01.376366Z",
+  "updatedAt": "2026-12-03T05:42:18.968054Z",
   "youtube": {
-    "count": 855000,
-    "display": "855,000",
+    "count": 857000,
+    "display": "857,000",
     "source": "Social Blade",
     "sourceUrl": "https://socialblade.com/youtube/handle/gon_vl/realtime",
-    "lastSuccessAt": "2026-12-02T05:04:01.376384Z",
+    "lastSuccessAt": "2026-12-03T05:42:18.968073Z",
     "status": "ok"
   },
   "x": {
-    "count": 0,
-    "display": "N/A",
-    "source": "",
-    "sourceUrl": "",
-    "lastSuccessAt": null,
-    "status": "stale",
-    "lastError": "ValueError: GON follower count not found in search text"
+    "count": 390000,
+    "display": "390,000",
+    "source": "Search Index",
+    "sourceUrl": "https://x.com/gonsan_vl",
+    "lastSuccessAt": "2026-12-03T05:42:19.202757Z",
+    "status": "ok"
   },
   "twitch": {
     "count": 552872,
     "display": "552,872",
     "source": "Streams Charts",
     "sourceUrl": "https://streamscharts.com/channels/gon_vl",
-    "lastSuccessAt": "2026-12-02T05:04:02.891624Z",
+    "lastSuccessAt": "2026-12-03T05:42:20.606750Z",
     "status": "ok"
   }
 }
